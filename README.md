@@ -1,15 +1,70 @@
-# Major Project 1
+# Luxora
 
-A full-stack web application for managing property listings and reviews. Built with Node.js, Express, MongoDB, and EJS templating.
+Luxora is a property listing platform built with the MERN stack (MongoDB, Express, React, Node.js). It allows users to browse, list, and review properties with a modern, user-friendly interface.
+
+## Live Demo
+
+[View Luxora Live](https://luxora-362e.onrender.com/listings)
+
+## Platform Workflow
+
+```mermaid
+flowchart TD
+    A[User visits Luxora] --> B[Browse Listings]
+    B --> C[View Listing Details]
+    C --> D[Login/Signup]
+    D --> E[Create Listing]
+    D --> F[Leave Review]
+    E --> G[Listing Added]
+    F --> H[Review Added]
+    G --> B
+    H --> C
+```
 
 ## Features
-- User authentication (signup, login, logout)
-- Create, edit, and delete property listings
-- Add and manage reviews for listings
-- Cloud image upload support
-- Interactive map integration
-- Flash messages for user feedback
-- Error handling and custom error pages
+
+- Browse property listings
+- View detailed property information
+- User authentication (signup/login)
+- Add new property listings
+- Leave reviews for properties
+- Responsive design
+
+## Tech Stack
+
+- **MongoDB**: Database
+- **Express.js**: Backend framework
+- **React.js**: Frontend library
+- **Node.js**: Server runtime
+
+## Getting Started
+
+1. Clone the repository:
+   ```bash
+   git clone <repo-url>
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Set up environment variables as needed (see `cloudConfig.js`).
+4. Start the server:
+   ```bash
+   npm start
+   ```
+
+## Folder Structure
+
+- `controllers/` - Route handlers for listings, reviews, users
+- `models/` - Mongoose schemas for listings, reviews, users
+- `routes/` - Express routes
+- `views/` - EJS templates
+- `public/` - Static assets (CSS, JS, images)
+- `utils/` - Utility functions and error handling
+
+## License
+
+MIT
 
 ## Project Structure
 ```
